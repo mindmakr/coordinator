@@ -4,6 +4,7 @@
 .mf-title { font-size: clamp(2.4rem, 6.4vw, 4.6rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.04; margin-bottom: 2rem; }
 .mf-intro { font-size: 1.25rem; color: var(--ink-2); max-width: 38rem; }
 .mf-by { font-weight: 700; margin-top: 1.6rem; padding-left: 1rem; border-left: 3px solid var(--accent); }
+.mf-watch { margin-top: 1.2rem; }
 
 .principles { list-style: none; counter-reset: p; margin: 4.5rem 0 0; padding: 0; }
 .principles li { counter-increment: p; display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); column-gap: 1rem; padding: 2.4rem 0; border-top: 1px solid var(--line); }
@@ -22,6 +23,8 @@
 }
 
 .mf-end { margin-top: 2rem; padding-top: 2.4rem; border-top: 1px solid var(--line); font-size: 1.1rem; color: var(--ink-2); }
+.mf-video { display: block; max-width: 36rem; margin: 2rem 0; }
+.mf-video img { display: block; width: 100%; height: auto; border-radius: 12px; }
 .mf-sign { font-size: .95rem; }
 
 @media (max-width: 600px) {
